@@ -12,3 +12,5 @@ group :test do
   gem "rackup"
   gem "webrick"
 end
+
+gem "bigdecimal", ">= 4.1"
