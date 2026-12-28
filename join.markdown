@@ -11,6 +11,8 @@ There are several ways that you can get involved with the Alliance of Civic Tech
 
 ## For organizations
 
+<p>Wondering if your organization is eligible? <strong><a href="{{ "/membership" | relative_url }}">See the membership criteria.</a></strong></p>
+
 <p>Membership applications for existing local civic tech organizations is now open! <strong><a href="{{ site.content.org_form }}">Click HERE to apply!</a></strong></p>
 
 <p>The Alliance of Civic Technologists is now recruiting civic technology leaders to start chapters in cities without an existing civic tech volunteer group. Fill out this form and we’ll be in touch! <strong><a href="{{ site.content.new_org_form }}">Express interest HERE!</a></strong></p>
