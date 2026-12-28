@@ -19,19 +19,24 @@ The Alliance of Civic Technology (ACT) is a solidarity network that connect volu
 
 <h2>Staff and Board</h2>
 
-- Christopher Whitaker (Executive Director)
-- Harlan Weber
-- Noel Hidalgo
-- Jill Bjers
-- Jake Durell
-- Matt Zagaja
+<h3>Board of Directors</h3>
+
+{% include board-table.html directors=site.data.board.directors %}
+
+<h3>Officers and Staff</h3>
+
+<ul>
+{% for person in site.data.board.officers %}
+  <li>{{ person.name }} ({{ person.role }})</li>
+{% endfor %}
+</ul>
 
 <h2>Organizing Documents</h2>
 
-* [Bylaws](https://docs.google.com/document/d/1gDhnQqsY3El2BfJuL7J_RHkY3eqJonRm4hZAY0PjBqY/edit?tab=t.0#heading=h.1n75naecuzjm)
-* [Code of Conduct](https://docs.google.com/document/d/1g5CBM9ccfElqQPeaTh0OQGyzbQH-NE8T8TemuL2jz94/edit?tab=t.0)
-* [Mission and Values](https://docs.google.com/document/d/1_3djhl9BpTSh7hbh1PLb2h4ilRgDdctN0SoCejleONc/edit?usp=sharing)
-* [MOU (Memorandum of Understanding)](https://docs.google.com/document/d/1TBfWrQPz4FwIKeJmsOSek9GSfBfQMFnXMAUbJgRs1fY/edit?usp=drive_link)
+* [Bylaws]({{ "/bylaws" | relative_url }})
+* [Governing documents]({{ "/governance" | relative_url }}#documents), including the Articles of Incorporation, Mission and Values Statement and Code of Conduct
+* [Membership documents]({{ "/governance" | relative_url }}#membership)
+* [Resolutions]({{ "/governance" | relative_url }}#resolutions)
 
 <!-- TODO
 <h2>Member Organizations</h2>

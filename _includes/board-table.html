@@ -1,0 +1,20 @@
+{%- assign today = site.time | date: "%Y-%m-%d" -%}
+<div class="table-responsive">
+  <table class="table board-table">
+    <thead>
+      <tr><th scope="col">Seat</th><th scope="col">Director</th><th scope="col">Elected</th><th scope="col">Next election</th><th scope="col">Term through</th></tr>
+    </thead>
+    <tbody>
+      {%- for person in include.directors -%}
+      {%- assign starts = person.starts | date: "%Y-%m-%d" %}
+      <tr>
+        <td>{{ person.seat }}</td>
+        <td><strong>{{ person.name }}</strong><br>{{ person.org }}{% if person.starts and starts > today %}<br><small class="text-body-secondary">Term starts {{ person.starts | date: "%B %-d, %Y" }}</small>{% endif %}</td>
+        <td>{{ person.elected }}</td>
+        <td>{{ person.next_election }}</td>
+        <td>{{ person.term_through | date: "%b %-d, %Y" }}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</div>

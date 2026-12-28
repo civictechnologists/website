@@ -1,0 +1,58 @@
+# Powers the Staff and Board section of /about.
+# starts: only for incoming directors. The "Term starts" note drops off
+# the first time the site is rebuilt after that date.
+directors:
+  - seat: 1
+    name: Noel Hidalgo
+    org: BetaNYC
+    elected: 2025
+    next_election: 2028
+    term_through: 2028-12-31
+  - seat: 2
+    name: Harlan Weber
+    org: Code for Boston
+    elected: 2026
+    next_election: 2029
+    term_through: 2029-12-31
+  - seat: 3
+    name: Nicole Dan
+    org: Florida Community Innovation
+    elected: 2025
+    next_election: 2027
+    term_through: 2027-12-31
+  - seat: 4
+    name: Brianda Hernandez
+    org: Open Sacramento
+    elected: 2025
+    next_election: 2028
+    term_through: 2028-12-31
+  - seat: 5
+    name: Aslan French
+    org: Open Austin
+    elected: 2025
+    next_election: 2028
+    term_through: 2028-12-31
+  - seat: 6
+    name: Francis Li
+    org: SF Civic Tech
+    elected: 2026
+    next_election: 2029
+    term_through: 2029-12-31
+    starts: 2027-01-01
+  - seat: 7
+    name: Nick Floersch
+    org: Code for BTV
+    elected: 2026
+    next_election: 2029
+    term_through: 2029-12-31
+    starts: 2027-01-01
+
+officers:
+  - name: Christopher Whitaker
+    role: Executive Director
+  - name: Brianda Hernandez
+    role: Secretary
+  - name: Matthew Zagaja
+    role: Treasurer
+  - name: Jake Durell
+    role: Counsel
