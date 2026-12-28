@@ -21,36 +21,12 @@ image: /assets/images/logo.png
   </div>
 </div>
 
-<div class="row mb-3">
-  <div class="col-md-6 text-center">
-    <h3 class="h1 text-secondary">Apply for Membership</h3>
-    <p class="d-grid">
-      <a href="{{ site.content.org_form }}" class="btn btn-primary">Click HERE to apply!</a>
-    </p>
-  </div>
-  <div class="col-md-6 text-center">
-    <h3 class="h1 text-secondary">Form a new organization</h3>
-    <p class="d-grid">
-      <a href="{{ site.content.new_org_form }}" class="btn btn-primary">Start a new organization</a>
-    </p>
-  </div>
-</div>
+{% include action-tiles.html %}
 
-<div class="row mb-3">
-  <div class="col-md-6 text-center">
-    <h3 class="h1 text-secondary">Join our mailing list!</h3>
-    <p class="d-grid">
-      <a href="https://eepurl.com/ithxXU" class="btn btn-primary">Join our mailing list</a>
-    </p>
-    <p><em>To stay in touch and/or join our efforts,  sign up for our mailing list.</em></p>
-  </div>
-  <div class="col-md-6 text-center">
-    <h3 class="h1 text-secondary">Donate today!</h3>
-    <p class="d-grid">
-      <a href="{{ site.content.donate_url }}" class="btn btn-primary">Donate to ACT</a>
-    </p>
-    <p><em>To support our efforts financially, donations can be made on Hack Club.</em></p>
-  </div>
+<div class="donate-band">
+  <img src="{{ "/assets/images/art/donate.svg" | relative_url }}" alt="">
+  <p><strong>Donate to ACT</strong></p>
+  <a href="{{ site.content.donate_url }}" class="btn btn-secondary btn-lg">Donate to ACT</a>
 </div>
 
 <!-- TODO
