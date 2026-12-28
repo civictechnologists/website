@@ -1,34 +1,104 @@
+# Shown on the homepage, /about and /members.
+# lat and lon put a pin on the /members map (lower 48 states only).
+# Optional, for pins that crowd each other:
+#   label: left or top   (the name goes to the right of the pin by default)
+#   nudge: [x, y]        (moves the pin, in percent of the map; negative is left or up)
 - name: BetaNYC
   url: https://beta.nyc/
+  place: New York, NY
+  lat: 40.71
+  lon: -74.01
+  nudge: [0.3, -0.8]
 - name: Chi Hack Night
   url: https://chihacknight.org/
+  place: Chicago, IL
+  lat: 41.88
+  lon: -87.63
+  label: left
 - name: Civic Tech Atlanta
   url: https://www.civictechatlanta.org
+  place: Atlanta, GA
+  lat: 33.75
+  lon: -84.39
 - name: Civic Tech DC
   url: https://www.civictechdc.org/
+  place: Washington, DC
+  lat: 38.91
+  lon: -77.04
+  nudge: [0.3, 2.2]
 - name: Code for Boston
   url: https://www.codeforboston.org/
+  place: Boston, MA
+  lat: 42.36
+  lon: -71.06
 - name: Code for BTV
   url: https://codeforbtv.org/
+  place: Burlington, VT
+  lat: 44.48
+  lon: -73.21
+  label: left
 - name: Code For Dayton
   url: https://www.codefordayton.org/
+  place: Dayton, OH
+  lat: 39.76
+  lon: -84.19
+  label: left
 - name: Code for Philly
   url: https://codeforphilly.org
+  place: Philadelphia, PA
+  lat: 39.95
+  lon: -75.17
+  nudge: [0, 1]
 - name: Florida Community Innovation
   url: https://floridainnovation.org/
+  place: Florida
+  lat: 28.1
+  lon: -81.7
+  label: left
 - name: Open Austin
   url: https://www.open-austin.org/
+  place: Austin, TX
+  lat: 30.27
+  lon: -97.74
 - name: Code for Charlottesville
   url: https://codeforcville.org/
+  place: Charlottesville, VA
+  lat: 38.03
+  lon: -78.48
+  label: left
 - name: Open Cleveland
   url: https://www.opencleveland.org/
+  place: Cleveland, OH
+  lat: 41.5
+  lon: -81.69
+  label: top
 - name: OpenOakland
   url: https://openoakland.org/
+  place: Oakland, CA
+  lat: 37.8
+  lon: -122.27
+  nudge: [0.6, 0]
 - name: Open Sacramento
   url: https://opensac.org/
+  place: Sacramento, CA
+  lat: 38.58
+  lon: -121.49
+  nudge: [0.4, -2]
 - name: Open Eugene
   url: https://openeugene.org/
+  place: Eugene, OR
+  lat: 44.05
+  lon: -123.09
 - name: SF Civic Tech
   url: https://www.sfcivictech.org/
+  place: San Francisco, CA
+  lat: 37.77
+  lon: -122.42
+  label: left
+  nudge: [-1, 0]
 - name: Open Source San Jose
   url: https://opensourcesanjose.org/
+  place: San Jose, CA
+  lat: 37.34
+  lon: -121.89
+  nudge: [0.4, 2]

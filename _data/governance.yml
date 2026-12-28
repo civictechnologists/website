@@ -25,7 +25,8 @@ documents:
   - title: Code of Conduct
     date: 2024-11-20
     summary: Expected behavior at ACT events and in its online spaces, and how to report a problem.
-    file: 2024-11-20-code-of-conduct.pdf
+    url: /code-of-conduct
+    link_text: Read or download
   - title: Conflict of Interest Policy
     date: 2024-11-20
     summary: How directors, officers and committee members disclose conflicts and step back from decisions.

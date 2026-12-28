@@ -25,6 +25,6 @@ Here are some quick notes about what’s been happening in the network!
 
 * [Florida Community Innovation](https://floridainnovation.org/) recently launched its digital humanities project, [www.gobituary.app](https://www.gobituary.app/). Registration is open for their social good innovation workshop series: [www.floridainnovation.org/store](http://floridainnovation.org/store) .
 * [OpenAustin](https://www.open-austin.org/) will be hosting a social event on January 9th. Come join if you’re in the area!
-* If you want to support ACT in the new year [donate here](https://hcb.hackclub.com/donations/start/alliance-of-civic-technologists)!
+* If you want to support ACT in the new year [donate here](/#donate)!
 
 ⠀

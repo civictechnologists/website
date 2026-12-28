@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="60" cy="62" r="52" fill="#E3F7FC"/>
+<path fill="#fff" d="M20 58 60 28 100 58V102H20z"/>
+<rect x="33" y="18" width="54" height="58" rx="4" fill="#fff"/>
+<path stroke="#B31942" stroke-width="4" d="M33 66V22a4 4 0 0 1 4-4H60"/>
+<path stroke="#0088D3" stroke-width="4" d="M60 18H87V66"/>
+<g fill="#0088D3"><circle cx="87" cy="18" r="4"/></g>
+<g transform="translate(60 40) scale(0.115) translate(-205 -205)" stroke-width="26"><path stroke="#B31942" d="M202 75 168 172 65 176 145 240 120 338 202 289"/><path stroke="#0088D3" d="M202 75 242 167 346 172 266 240 289 338 202 289"/><g fill="#0088D3" stroke="none"><circle cx="202" cy="75" r="21"/><circle cx="242" cy="167" r="21"/><circle cx="346" cy="172" r="21"/><circle cx="266" cy="240" r="21"/><circle cx="289" cy="338" r="21"/><circle cx="202" cy="289" r="21"/></g></g>
+<path stroke="#0088D3" stroke-width="3" d="M45 62h30"/>
+<path fill="#fff" d="M20 58 60 86 100 58V102H20z"/>
+<path stroke="#B31942" stroke-width="4" d="M60 102H26a6 6 0 0 1-6-6V58L60 86"/>
+<path stroke="#0088D3" stroke-width="4" d="M60 86 100 58V102H60"/>
+<g fill="#0088D3"><circle cx="60" cy="86" r="4"/><circle cx="100" cy="58" r="4"/><circle cx="100" cy="102" r="4"/><circle cx="60" cy="102" r="4"/></g>
+<path stroke="#FFDD00" stroke-width="3" d="M18 38l-6-4M22 26l-4-6M102 38l6-4M98 26l4-6"/>
+</svg>
