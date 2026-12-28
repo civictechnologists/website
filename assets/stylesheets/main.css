@@ -11986,6 +11986,42 @@ textarea.form-control-lg {
   line-height: 35px;
 }
 
+.member-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 2rem;
+}
+@media (min-width: 768px) {
+  .member-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+}
+.member-list a {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0.65rem 0.9rem;
+  background: #E3F7FC;
+  border-left: 4px solid #0088D3;
+  border-radius: 0.25rem;
+  color: #052F42;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s;
+}
+.member-list a:hover, .member-list a:focus-visible {
+  background: #052F42;
+  border-left-color: #B31942;
+  color: #fff;
+}
+
 .text-col-1 {
   column-count: 1;
   column-gap: 1.5rem;
@@ -12114,6 +12150,130 @@ textarea.form-control-lg {
   .text-col-xxl-4 {
     column-count: 4;
     column-gap: 1.5rem;
+  }
+}
+.bylaws del {
+  display: none;
+}
+.bylaws ins {
+  text-decoration: none;
+}
+.bylaws h2, .bylaws .h2 {
+  margin-top: 2rem;
+  font-size: 1.6rem;
+}
+.bylaws [id^=s] {
+  scroll-margin-top: 6rem;
+}
+
+.bylaws:has(#show-redline:checked) del {
+  display: inline;
+  color: #B31942;
+  background-color: #F7D5E3;
+  text-decoration: line-through;
+}
+.bylaws:has(#show-redline:checked) ins {
+  color: rgb(0%, 33.9968404423%, 52.7450980392%);
+  background-color: #E3F7FC;
+  text-decoration: underline;
+}
+.bylaws:has(#show-redline:checked) .bylaws-legend {
+  visibility: visible;
+}
+
+.bylaws-toggle {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.75rem 0;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.bylaws-legend {
+  visibility: hidden;
+}
+
+@media (min-width: 768px) {
+  .bylaws-toc {
+    columns: 2;
+  }
+}
+
+.bylaws-clause {
+  display: flex;
+  gap: 0.75rem;
+}
+.bylaws-clause p {
+  flex: 1;
+  min-width: 0;
+}
+
+.bylaws-num {
+  flex-shrink: 0;
+  min-width: 2.75rem;
+  color: inherit;
+  text-decoration: none;
+}
+.bylaws-num:hover, .bylaws-num:focus {
+  text-decoration: underline;
+}
+
+.bylaws-level-2 {
+  margin-left: 1rem;
+}
+
+.bylaws-level-3 {
+  margin-left: 2rem;
+}
+
+@media (min-width: 768px) {
+  .bylaws-level-2 {
+    margin-left: 3.5rem;
+  }
+  .bylaws-level-3 {
+    margin-left: 7rem;
+  }
+}
+.bylaws-seats {
+  font-size: 0.85rem;
+  text-align: center;
+  vertical-align: middle;
+}
+
+@media print {
+  .bylaws-toggle {
+    position: static;
+  }
+  .bylaws-toggle .form-check {
+    display: none;
+  }
+}
+@media (max-width: 575.98px) {
+  .governance-table thead {
+    display: none;
+  }
+  .governance-table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    border-bottom: 1px solid var(--bs-border-color);
+  }
+  .governance-table td {
+    border: 0;
+  }
+  .governance-table td:nth-child(2) {
+    grid-column: 1/-1;
+    order: 1;
+    padding-top: 0;
+  }
+  .board-table th, .board-table td {
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
   }
 }
 .container {
