@@ -12,10 +12,13 @@ RSpec.describe "Governance" do
   end
 
   it "links only to PDFs that exist, and links every posted PDF" do
-    visit "/governance.html"
-    linked = page.all("a[href$='.pdf']").map { |a| File.basename(URI(a[:href]).path) }.sort
-    posted = Dir.children(File.join(SITE_DIR, "assets/documents/governance")).sort
-    expect(linked).to eq(posted)
+    # The Code of Conduct PDF is linked from its own page instead of the table.
+    linked = ["/governance.html", "/code-of-conduct.html"].flat_map do |path|
+      visit path
+      page.all("a[href$='.pdf']").map { |a| File.basename(URI(a[:href]).path) }
+    end
+    posted = Dir.children(File.join(SITE_DIR, "assets/documents/governance"))
+    expect(linked.sort).to eq(posted.sort)
   end
 
   it "shows the board on the about page" do
