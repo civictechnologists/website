@@ -13,6 +13,15 @@ RSpec.describe "Homepage" do
 
     titles = page.all(".action-tile .action-title").map(&:text)
     expect(titles).to eq(["Membership criteria", "Apply for membership", "Form a new organization", "Join our mailing list"])
-    expect(page).to have_css(".action-tiles + .donate-band a", text: "Donate to ACT")
+    expect(page).to have_css(".action-tiles + #donate", text: "hello@civictechnologists.org")
+  end
+
+  it "sends the menu's Donate link to the donate box, which gives a way to donate" do
+    visit "/"
+    within("nav") { click_link "Donate" }
+    expect(page).to have_css("#donate:target")
+
+    click_button "Copy email address"
+    expect(page).to have_button(text: /Copied!|hello@civictechnologists\.org/)
   end
 end

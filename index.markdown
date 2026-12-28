@@ -23,11 +23,28 @@ image: /assets/images/logo.png
 
 {% include action-tiles.html %}
 
-<div class="donate-band">
+<div class="donate-band" id="donate">
   <img src="{{ "/assets/images/art/donate.svg" | relative_url }}" alt="">
-  <p><strong>Donate to ACT</strong></p>
-  <a href="{{ site.content.donate_url }}" class="btn btn-secondary btn-lg">Donate to ACT</a>
+  <p>
+    <strong>Donate to ACT</strong><br>
+    ACT is a 501(c)(3) nonprofit. To coordinate a donation, email <a href="mailto:{{ site.content.email_contact }}?subject=Donation%20to%20ACT">{{ site.content.email_contact }}</a>.<br>
+    <em>Our online donation portal is coming soon.</em>
+  </p>
+  <button type="button" class="btn btn-secondary btn-lg" id="copy-donate-email" data-email="{{ site.content.email_contact }}" aria-live="polite">Copy email address</button>
 </div>
+
+<script>
+  document.getElementById("copy-donate-email").addEventListener("click", async (event) => {
+    const button = event.currentTarget;
+    try {
+      await navigator.clipboard.writeText(button.dataset.email);
+      button.textContent = "Copied!";
+    } catch {
+      button.textContent = button.dataset.email;
+    }
+    setTimeout(() => { button.textContent = "Copy email address"; }, 3000);
+  });
+</script>
 
 <!-- TODO
 <h2>Member Organizations</h2>

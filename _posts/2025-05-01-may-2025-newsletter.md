@@ -7,7 +7,7 @@ date: 2025-05-01 0:00:00 -0700
 
 [Our union-made two inch hex stickers](https://bsky.app/profile/civicwhitaker.com/post/3lnnuzmpoq22o) are finally here! Over the next week, member organizations that submitted designs, should expect to hear from us and will have their stickers shipped to them.
 
-Those not a part of the Alliance of Civic Technologists or its member organizations, but still want a sticker, will have a chance, by as Open Austin says “keeping the lights on” and [donating](https://hcb.hackclub.com/donations/start/alliance-of-civic-technologists) between now and May 15th, (with your email included.) All profits from this donation drive will be used to help support our CityCamp initiative in the fall.
+Those not a part of the Alliance of Civic Technologists or its member organizations, but still want a sticker, will have a chance, by as Open Austin says “keeping the lights on” and [donating](/#donate) between now and May 15th, (with your email included.) All profits from this donation drive will be used to help support our CityCamp initiative in the fall.
 
 ### CityCamp Comeback
 
