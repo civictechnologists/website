@@ -1,0 +1,64 @@
+// Member map on /members. Names show on wider screens; on phones the list below names each member.
+.member-map {
+  position: relative;
+  margin-top: 1rem;
+  padding: 0;
+  background: $act-light-blue;
+  border-radius: 0.75rem;
+
+  > img { display: block; width: 100%; }
+}
+
+.map-pin {
+  position: absolute;
+  width: 14px;
+  height: 19px;
+  margin: -19px 0 0 -7px;
+  text-decoration: none;
+
+  @include media-breakpoint-up(md) {
+    width: 21px;
+    height: 28px;
+    margin: -28px 0 0 -10.5px;
+  }
+
+  svg {
+    display: block;
+    width: 100%;
+    fill: var(--member-color, #{$act-democracy-blue});
+    stroke: #fff;
+    stroke-width: 1.5;
+    transform-origin: 50% 100%;
+    transition: transform 0.2s;
+  }
+
+  .map-pin-star { fill: #fff; stroke: none; }
+
+  &:nth-of-type(even) svg { fill: var(--member-color, #{$act-old-glory-red}); }
+
+  span {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 2px);
+    transform: translateY(-60%);
+    color: $act-dark-blue;
+    font-family: $headings-font-family;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff;
+    white-space: nowrap;
+
+    @include media-breakpoint-up(md) { display: block; }
+  }
+
+  &.map-pin-left span { right: calc(100% + 2px); left: auto; }
+  &.map-pin-top span { top: auto; bottom: 100%; left: 50%; transform: translateX(-50%); }
+
+  &:hover {
+    z-index: 2;
+    svg { transform: scale(1.35); }
+    span { text-decoration: underline; }
+  }
+}

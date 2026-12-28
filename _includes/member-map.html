@@ -1,0 +1,13 @@
+{%- comment -%}
+  The map covers longitude -130 to -62 and latitude 50 to 24, matching assets/images/art/us-map.svg.
+  It is hidden from screen readers because the member list below it has the same links.
+{%- endcomment -%}
+<div class="member-map" aria-hidden="true">
+  <img src="{{ "/assets/images/art/us-map.svg" | relative_url }}" alt="">
+  {% for member in include.members %}{% if member.lat and member.lon %}
+  {%- assign x = member.lon | plus: 130 | times: 100.0 | divided_by: 68 -%}
+  {%- assign y = 50 | minus: member.lat | times: 100.0 | divided_by: 26 -%}
+  {%- if member.nudge -%}{%- assign x = x | plus: member.nudge[0] -%}{%- assign y = y | plus: member.nudge[1] -%}{%- endif -%}
+  <a class="map-pin map-pin-{{ member.label | default: "right" }}" href="{{ member.url }}" title="{{ member.name }}, {{ member.place }}" tabindex="-1" style="left: {{ x | round: 2 }}%; top: {{ y | round: 2 }}%"><svg viewBox="0 0 24 32"><path d="M12 31C5 21 1 17 1 11.500a11 11 0 0 1 22 0C23 17 19 21 12 31z"/><path class="map-pin-star" d="M12 5l1.900 4.200 4.600.5-3.400 3.100.9 4.500-4-2.300-4 2.300.9-4.500-3.400-3.100 4.600-.5z"/></svg><span>{{ member.name }}</span></a>
+  {% endif %}{% endfor %}
+</div>

@@ -19,7 +19,7 @@ There are several ways that you can get involved with the Alliance of Civic Tech
 
 ## For individuals
 
-* **Join a Local Organization**: Find your local organization [from this list of member organizations](/about#organizations).
+* **Join a Local Organization**: Find your local organization [from this list of member organizations](/members).
 * [**Donate**]({{ site.content.donate_url }}): ACT is a 501(c)(3) nonprofit. Email [{{ site.content.email_contact }}](mailto:{{ site.content.email_contact }}) to coordinate a tax-deductible donation. An online donation portal is coming soon.
 * [**Subscribe to the Newsletter**](https://eepurl.com/ithxXU): Sign up with your email to receive news, announcements, and invitations for ACT meetings. We will never use your email for any other purpose.
 * [**Join the Discord**]({{ site.content.discord_url }}): Join our public chat server to meet others, get help, and shape the future of ACT. Channels include:

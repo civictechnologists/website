@@ -15,7 +15,7 @@ The Alliance of Civic Technology (ACT) is a solidarity network that connect volu
 
 <h2 id="organizations">Member Organizations</h2>
 
-{% include members-list.html members=site.data.members %}
+{% include members-list.html members=site.data.members map_link=true %}
 
 <h2>Staff and Board</h2>
 
