@@ -1,0 +1,105 @@
+# Powers /governance. Newest first in each list.
+#   file: name of a PDF in assets/documents/governance/
+#   url:  use instead of file to link to a page or outside form
+# An entry with neither shows "Not yet posted".
+# Only add PDFs with e-signature audit pages removed. They list signers' emails and IP addresses.
+
+documents:
+  - title: Bylaws
+    date: 2026-09-17
+    summary: How ACT is run, including its board, officers, committees, membership and annual Congress. The page can show what changed from the 2024 version.
+    url: /bylaws
+    link_text: Read or download
+  - title: Articles of Incorporation, as amended and restated
+    date: 2026-04-07
+    summary: ACT's founding charter, currently in effect. This copy is certified by the Vermont Secretary of State.
+    file: 2026-04-07-amended-and-restated-articles-certified.pdf
+  - title: IRS determination letter
+    date: 2026-04-02
+    summary: Confirms that ACT is a 501(c)(3) public charity and that donations to it are tax deductible.
+    file: 2026-04-02-irs-determination-letter.pdf
+  - title: Mission and Values Statement
+    date: 2024-11-20
+    summary: What ACT is for and the principles that guide its decisions.
+    file: 2024-11-20-mission-and-values-statement.pdf
+  - title: Code of Conduct
+    date: 2024-11-20
+    summary: Expected behavior at ACT events and in its online spaces, and how to report a problem.
+    file: 2024-11-20-code-of-conduct.pdf
+  - title: Conflict of Interest Policy
+    date: 2024-11-20
+    summary: How directors, officers and committee members disclose conflicts and step back from decisions.
+    file: 2024-11-20-conflict-of-interest-policy.pdf
+  - title: Original Articles of Incorporation
+    date: 2023-09-20
+    summary: The charter that created ACT as a Vermont nonprofit. Replaced by the 2026 version above.
+    file: 2023-09-20-articles-of-incorporation.pdf
+
+membership:
+  - title: Membership application
+    summary: The form for existing civic tech organizations that want to join ACT.
+    url_key: org_form
+    link_text: Apply online
+  - title: Membership renewal agreement
+    date: 2026-10-01
+    date_text: "2026"
+    summary: Renews a member organization through March 1, 2028, on the terms of its original agreement.
+    file: 2026-membership-renewal.pdf
+  - title: Membership agreement (Memorandum of Understanding)
+    date: 2024-11-20
+    summary: The original agreement between ACT and each member organization, covering delegates, responsibilities and use of logos.
+    file: 2024-11-20-membership-mou.pdf
+
+resolutions:
+  - title: Amendment of Bylaws
+    date: 2026-09-17
+    summary: Moved the annual Congress deadline to December 1 and the start of director terms to January 1, allowed electronic voting, and updated the payment and contract approval rules.
+    file: 2026-09-17-resolution-amendment-of-bylaws.pdf
+  - title: Banking and Depository Authority
+    date: 2026-09-02
+    summary: Confirmed ACT's officers and authorized ACT to open its own bank accounts. Partly redacted.
+    file: 2026-09-02-resolution-banking-and-depository-authority.pdf
+  - title: Amendment of Articles
+    date: 2026-04-01
+    summary: Clarified ACT's charitable purpose, as part of its application for 501(c)(3) status.
+    file: 2026-04-01-resolution-amendment-of-articles.pdf
+  - title: Bylaws and related documents
+    date: 2024-11-20
+    summary: Adopted the first Bylaws, the Mission and Values Statement and the Conflict of Interest Policy, and appointed the first Membership Committee. All three documents are attached.
+    file: 2024-11-20-resolution-bylaws-and-related-documents.pdf
+  - title: Code of Conduct
+    date: 2024-11-20
+    summary: Adopted the Code of Conduct, which is attached.
+    file: 2024-11-20-resolution-code-of-conduct.pdf
+  - title: Membership agreement
+    date: 2024-11-20
+    summary: The Membership Committee's approval of the agreement used to admit member organizations.
+    file: 2024-11-20-resolution-membership-mou.pdf
+  - title: Amendment of Articles
+    date: 2024-11-20
+    summary: Allowed members to vote by written ballot without a meeting, and tied director terms to the Bylaws.
+    file: 2024-11-20-resolution-amendment-of-articles.pdf
+  - title: Renewal of director term
+    date: 2024-11-18
+    summary: Renewed Noel Hidalgo's term as a director for one year.
+    file: 2024-11-18-resolution-renewal-of-director-term.pdf
+  - title: Executive Director
+    date: 2024-07-31
+    summary: Appointed Christopher Whitaker as sole Executive Director, replacing three interim co-executive directors.
+    file: 2024-07-31-resolution-executive-director.pdf
+  - title: Fiscal sponsorship
+    date: 2024-03-22
+    summary: Authorized moving ACT's fiscal sponsorship from the Open Collective Foundation, which was closing, to Hack Club. Partly redacted.
+    file: 2024-03-22-resolution-fiscal-sponsorship.pdf
+  - title: Dissolution in Illinois and incorporation in Vermont
+    date: 2023-11-01
+    summary: Confirmed closing the original Illinois organization and incorporating in Vermont.
+    file: 2023-11-01-resolution-illinois-dissolution-vermont-incorporation.pdf
+  - title: Interim officers
+    date: 2023-08-31
+    summary: Appointed three interim co-executive directors, a secretary, a treasurer and an auditor.
+    file: 2023-08-31-resolution-interim-officers.pdf
+  - title: Director resignation and appointment
+    date: 2023-08-15
+    summary: Accepted Christopher Whitaker's resignation as an interim director and appointed Noel Hidalgo.
+    file: 2023-08-15-resolution-director-resignation-and-appointment.pdf

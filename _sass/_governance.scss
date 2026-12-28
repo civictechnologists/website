@@ -1,0 +1,13 @@
+// On phones, each row stacks: date and document link on top, description below.
+@media (max-width: 575.98px) {
+  .governance-table {
+    thead { display: none; }
+    tr {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      border-bottom: 1px solid var(--bs-border-color);
+    }
+    td { border: 0; }
+    td:nth-child(2) { grid-column: 1 / -1; order: 1; padding-top: 0; }
+  }
+}
