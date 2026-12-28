@@ -1,0 +1,22 @@
+---
+layout: default
+title: Governance
+description: Governing documents, membership documents and board resolutions of the Alliance of Civic Technologists.
+---
+<header class="page-header">
+  <h1 class="page-title">Governance</h1>
+</header>
+
+<p>
+  These are the documents that set out how the Alliance of Civic Technologists is run, and the resolutions its leaders have signed. Where a document was signed electronically, the audit pages listing signers' emails and IP addresses have been removed.
+</p>
+
+<h2 id="documents">Governing documents</h2>
+{% include governance-table.html items=site.data.governance.documents heading="What it is" %}
+
+<h2 id="membership">Membership documents</h2>
+{% include governance-table.html items=site.data.governance.membership heading="What it is" %}
+
+<h2 id="resolutions">Resolutions</h2>
+<p>Each date is when the last signature was added.</p>
+{% include governance-table.html items=site.data.governance.resolutions heading="What it did" %}

@@ -53,3 +53,7 @@ This site is set up as a standard Ruby project with Bundler. To get started:
     1. Then install the Ruby version specified in `.ruby-version`: `rbenv install $(cat .ruby-version)`
 1. Run bundler to install dependencies: `bundle install`
 1. Start the jekyll webserver: `bundle exec jekyll serve`
+
+## Governance documents
+
+The [Governance page](https://www.civictechnologists.org/governance) is built from `_data/governance.yml`, and its PDFs live in `assets/documents/`. This repository is public and keeps old versions of every file, so remove private information (signers' emails, IP addresses, bank details) from a PDF **before** committing it.

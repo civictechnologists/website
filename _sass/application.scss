@@ -5,7 +5,10 @@ $fa-font-path: "../fonts/fontawesome";
 @import "vendor/bootstrap/bootstrap";
 @import "posts";
 @import "about";
+@import "members";
 @import "text-columns";
+@import "bylaws";
+@import "governance";
 
 .container {
   max-width: 55em;

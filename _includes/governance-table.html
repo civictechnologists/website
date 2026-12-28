@@ -1,0 +1,26 @@
+<div class="table-responsive">
+  <table class="table governance-table">
+    <thead>
+      <tr><th scope="col">Date</th><th scope="col">{{ include.heading }}</th><th scope="col">Document</th></tr>
+    </thead>
+    <tbody>
+      {% for item in include.items %}
+      <tr>
+        <td class="text-nowrap">{% if item.date_text %}{{ item.date_text }}{% elsif item.date %}{{ item.date | date: "%b %-d, %Y" }}{% else %}Current{% endif %}</td>
+        <td><strong>{{ item.title }}</strong><br>{{ item.summary }}</td>
+        <td class="text-nowrap">
+          {%- if item.file -%}
+            <a href="{{ "/assets/documents/governance/" | append: item.file | relative_url }}" aria-label="PDF: {{ item.title | escape }}{% if item.date %}, {{ item.date | date: "%Y" }}{% endif %}">PDF</a>
+          {%- elsif item.url_key -%}
+            <a href="{{ site.content[item.url_key] }}">{{ item.link_text }}</a>
+          {%- elsif item.url -%}
+            <a href="{{ item.url | relative_url }}">{{ item.link_text }}</a>
+          {%- else -%}
+            <span class="text-body-secondary">Not yet posted</span>
+          {%- endif -%}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

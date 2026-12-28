@@ -1,0 +1,38 @@
+// Member organizations on /about: two columns on phones, three on desktop.
+.member-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 2rem;
+
+  @include media-breakpoint-up(md) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0.65rem 0.9rem;
+    background: $act-light-blue;
+    border-left: 4px solid $act-democracy-blue;
+    border-radius: 0.25rem;
+    color: $act-dark-blue;
+    font-family: $headings-font-family;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background-color 0.15s, color 0.15s;
+
+    &:hover,
+    &:focus-visible {
+      background: $act-dark-blue;
+      border-left-color: $act-old-glory-red;
+      color: #fff;
+    }
+  }
+}
