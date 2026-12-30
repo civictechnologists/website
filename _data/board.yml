@@ -1,4 +1,4 @@
-# Powers the Staff and Board section of /about.
+# Powers the board and officers tables on /about.
 # starts: only for incoming directors. The "Term starts" note drops off
 # the first time the site is rebuilt after that date.
 directors:
@@ -47,12 +47,18 @@ directors:
     term_through: 2029-12-31
     starts: 2027-01-01
 
+# since: the date the appointing resolution was fully signed. For Counsel, the
+# date the engagement agreement was signed.
 officers:
   - name: Christopher Whitaker
     role: Executive Director
+    since: 2024-07-31
   - name: Brianda Hernandez
     role: Secretary
+    since: 2023-08-31
   - name: Matthew Zagaja
     role: Treasurer
+    since: 2023-08-31
   - name: Jake Durell
     role: Counsel
+    since: 2023-05-19

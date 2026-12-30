@@ -1,0 +1,16 @@
+# Picks the drawing for each type of entry on /meetings. Each name must match a type in meetings.yml.
+# art: name of a drawing in assets/images/art/events/
+- name: Board
+  art: board
+- name: Delegates
+  art: delegates
+- name: Congress
+  art: congress
+- name: Town hall
+  art: town-hall
+- name: Community
+  art: community
+- name: Social
+  art: social
+- name: Milestone
+  art: milestone

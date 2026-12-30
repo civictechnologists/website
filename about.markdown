@@ -7,36 +7,31 @@ title: About
 </header>
 
 <p>
-The mission of the Alliance of Civic Technologists is to support, grow, and enable a network of local volunteer civic technology organizations to enable more effective and equitable delivery of government and public services to the people who rely on them and to ensure the government utilizes technology in ways that advance and protect human and civil rights.
+The mission of the Alliance of Civic Technologists (ACT) is to enable volunteer civic technology communities across the United States and provide them with resources and a network of peers.
 </p>
 <p>
-The Alliance of Civic Technology (ACT) is a solidarity network that connect volunteer civic technology efforts in their local communities through supporting digital service projects and educating stakeholders on technology issues in the public space.
+ACT is a solidarity network that connects volunteer civic technology efforts in local communities by supporting digital service projects and educating stakeholders on technology issues in the public space.
 </p>
+
+<h2 id="governance">Governance</h2>
+
+{% include governance-tiles.html %}
 
 <h2 id="organizations">Member Organizations</h2>
 
-{% include members-list.html members=site.data.members map_link=true %}
+<a class="action-tile member-tile" href="{{ "/members" | relative_url }}">
+  <span class="action-art"><img src="{{ "/assets/images/art/us-mini.svg" | relative_url }}" alt=""></span>
+  <span class="action-title">Meet our {{ site.data.members | size }} member organizations</span>
+  <span class="action-text">Find a local civic tech group on the map</span>
+</a>
 
-<h2>Staff and Board</h2>
-
-<h3>Board of Directors</h3>
+<h2>Board of Directors</h2>
 
 {% include board-table.html directors=site.data.board.directors %}
 
-<h3>Officers and Staff</h3>
+<h2>Officers and Staff</h2>
 
-<ul>
-{% for person in site.data.board.officers %}
-  <li>{{ person.name }} ({{ person.role }})</li>
-{% endfor %}
-</ul>
-
-<h2>Organizing Documents</h2>
-
-* [Bylaws]({{ "/bylaws" | relative_url }})
-* [Governing documents]({{ "/governance" | relative_url }}#documents), including the Articles of Incorporation, Mission and Values Statement and Code of Conduct
-* [Membership documents]({{ "/governance" | relative_url }}#membership)
-* [Resolutions]({{ "/governance" | relative_url }}#resolutions)
+{% include officers-table.html officers=site.data.board.officers %}
 
 <!-- TODO
 <h2>Member Organizations</h2>

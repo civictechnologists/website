@@ -24,4 +24,11 @@ RSpec.describe "Homepage" do
     click_button "Copy email address"
     expect(page).to have_button(text: /Copied!|hello@civictechnologists\.org/)
   end
+
+  it "gives the stylesheet and script a new URL on each build, so old copies are not reused" do
+    visit "/"
+    expect(page).to have_css("link[href*='main.css?v=']", visible: :all)
+    expect(page).to have_css("script[src*='main.js?v=']", visible: :all)
+    expect(page).to have_css(".action-tile", style: { "display" => "grid" }, minimum: 4)
+  end
 end

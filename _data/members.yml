@@ -1,4 +1,4 @@
-# Shown on the homepage, /about and /members.
+# Shown on the homepage and /members. /about shows how many there are.
 # lat and lon put a pin on the /members map (lower 48 states only).
 # Optional, for pins that crowd each other:
 #   label: left or top   (the name goes to the right of the pin by default)

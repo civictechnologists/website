@@ -57,3 +57,7 @@ This site is set up as a standard Ruby project with Bundler. To get started:
 ## Governance documents
 
 The [Governance page](https://www.civictechnologists.org/governance) is built from `_data/governance.yml`, and its PDFs live in `assets/documents/`. This repository is public and keeps old versions of every file, so remove private information (signers' emails, IP addresses, bank details) from a PDF **before** committing it.
+
+## Meetings and minutes
+
+The [Meetings page](https://www.civictechnologists.org/meetings) is built from `_data/meetings.yml`. To add a meeting, copy an existing entry to the top of the file. The comment at the top of the file explains each field and what to leave out, since the page and this repository are both public. Copies of outside documents that matter to ACT's history are in `DOCS/history/`, which is not published on the website.
