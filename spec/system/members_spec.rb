@@ -19,6 +19,12 @@ RSpec.describe "Member organizations" do
     expect(page).to have_css(".action-tile", count: 4)
   end
 
+  it "links to the members page from the about page" do
+    visit "/about.html"
+    expect(page).to have_no_css(".member-list")
+    expect(page).to have_css("a.member-tile[href='/members']", text: "#{members.size} member organizations")
+  end
+
   it "alternates red and blue, swaps them on each load, and matches cards to pins" do
     colors = lambda do |selector|
       page.evaluate_script(<<~JS)
@@ -35,5 +41,18 @@ RSpec.describe "Member organizations" do
       cards
     end
     expect(first.zip(second)).to all(satisfy { |a, b| a != b })
+  end
+
+  it "alternates colors across and down in the two phone columns" do
+    page.current_window.resize_to(390, 844)
+    visit "/members.html"
+    colors = page.evaluate_script(<<~JS)
+      [...document.querySelectorAll(".member-list a:not(.member-join)")].map((el) => el.style.getPropertyValue("--member-color"))
+    JS
+    rows = colors.each_slice(2).to_a
+    expect(rows.select { |row| row.size == 2 }).to all(satisfy { |a, b| a != b })
+    expect(rows.map(&:first).each_cons(2)).to all(satisfy { |a, b| a != b })
+  ensure
+    page.current_window.resize_to(1024, 768)
   end
 end

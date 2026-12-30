@@ -11,7 +11,7 @@
 </div>
 
 <script>
-  // The cards alternate blue and red. Each page load swaps which color goes first,
+  // The cards alternate blue and red, both across and down. Each page load swaps which color goes first,
   // so no group is tied to a party color. A group's card and map pin always match.
   (() => {
     let start = Math.random() < 0.5 ? 0 : 1;
@@ -22,10 +22,17 @@
     } catch { /* Storage is blocked, so keep the random start. */ }
 
     const pins = [...document.querySelectorAll(".map-pin")];
-    document.querySelectorAll(".member-list a:not(.member-join)").forEach((card, i) => {
-      const color = (i + start) % 2 ? "#B31942" : "#0088D3";
-      card.style.setProperty("--member-color", color);
-      pins.filter((pin) => pin.href === card.href).forEach((pin) => pin.style.setProperty("--member-color", color));
-    });
+    const list = document.querySelector(".member-list");
+    const paint = () => {
+      const columns = getComputedStyle(list).gridTemplateColumns.split(" ").length;
+      list.querySelectorAll("a:not(.member-join)").forEach((card, i) => {
+        const color = (Math.floor(i / columns) + (i % columns) + start) % 2 ? "#B31942" : "#0088D3";
+        card.style.setProperty("--member-color", color);
+        pins.filter((pin) => pin.href === card.href).forEach((pin) => pin.style.setProperty("--member-color", color));
+      });
+    };
+    paint();
+    // The number of columns changes with the screen width.
+    window.addEventListener("resize", paint);
   })();
 </script>

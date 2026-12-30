@@ -1,0 +1,44 @@
+---
+layout: default
+title: Meetings and Minutes
+description: A timeline of the Alliance of Civic Technologists' meetings and key dates since 2023, with minutes where they exist.
+---
+<header class="page-header">
+  <h1 class="page-title">Meetings and Minutes</h1>
+</header>
+
+<p>
+  This is a record of ACT's meetings since the first community call in March 2023, with minutes where they exist. It was put together in December 2026 from emails, calendars, shared files and newsletters, so some meetings may be missing. If you have notes or a correction, email <a href="mailto:{{ site.content.email_contact }}">{{ site.content.email_contact }}</a>.
+</p>
+<p>
+  ACT was incorporated in Vermont on September 20, 2023. Earlier entries come from the months when the network was getting started. Some decisions were made by signed resolution instead of at a meeting. Those are on the <a href="{{ "/governance" | relative_url }}#resolutions">Governance page</a>.
+</p>
+
+{% assign years = site.data.meetings | group_by_exp: "m", "m.date | date: '%Y'" %}
+{% assign oldest_first = years | reverse %}
+<nav class="year-strip" aria-label="Jump to a year or key event">
+  <ol>
+    {% for year in oldest_first %}
+    <li>
+      <a class="year-strip-year" href="#y{{ year.name }}">{{ year.name }}</a>
+      <ul>
+        {% assign events = year.items | where_exp: "m", "m.highlight" | reverse %}
+        {% for m in events %}
+        {% assign type = site.data.meeting_types | where: "name", m.type | first %}
+        <li><a href="#{{ m.date | date: "%Y-%m-%d" }}">
+          <img src="{{ "/assets/images/art/events/" | append: type.art | append: ".svg" | relative_url }}" alt="" width="120" height="120">
+          <span><small>{{ m.date | date: "%b" }}</small> {{ m.highlight }}</span>
+        </a></li>
+        {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ol>
+</nav>
+
+{% for year in years %}
+<h2 id="y{{ year.name }}">{{ year.name }}</h2>
+<div class="meeting-timeline">
+{% for meeting in year.items %}{% include meeting.html meeting=meeting %}{% endfor %}
+</div>
+{% endfor %}

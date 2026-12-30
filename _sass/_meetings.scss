@@ -1,0 +1,113 @@
+// The strip of years at the top of /meetings: oldest to newest, left to right.
+// On phones it runs down the page instead.
+.year-strip {
+  margin: 1.5rem 0 2rem;
+
+  ol, ul { margin: 0; padding: 0; list-style: none; }
+
+  > ol {
+    display: grid;
+    @include media-breakpoint-up(md) { grid-auto-flow: column; grid-auto-columns: 1fr; }
+
+    > li {
+      position: relative;
+      padding: 0 0 1.25rem 2rem;
+      @include media-breakpoint-up(md) { padding: 2rem 1rem 0 0; }
+
+      // The line, red in the first half and blue in the second like the ACT star.
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0.9rem;
+        bottom: -0.9rem;
+        left: 0.5rem;
+        width: 4px;
+        background: $act-old-glory-red;
+
+        @include media-breakpoint-up(md) { top: 0.5rem; right: 0; bottom: auto; left: 0; width: auto; height: 4px; }
+      }
+
+      // The dot for each year.
+      &::after {
+        content: "";
+        position: absolute;
+        top: 0.5rem;
+        left: calc(0.5rem + 2px);
+        width: 1.25rem;
+        height: 1.25rem;
+        background: #fff;
+        border: 4px solid $act-old-glory-red;
+        border-radius: 50%;
+        transform: translateX(-50%);
+
+        @include media-breakpoint-up(md) { top: calc(0.5rem + 2px); left: 0; transform: translateY(-50%); }
+      }
+
+      &:nth-child(n + 3)::before { background: $act-democracy-blue; }
+      &:nth-child(n + 3)::after { background: $act-democracy-blue; border-color: $act-democracy-blue; }
+      &:last-child::before { @include media-breakpoint-down(md) { display: none; } }
+    }
+  }
+
+  a { color: $act-dark-blue; text-decoration: none; }
+  a:hover, a:focus-visible { color: $act-old-glory-red; text-decoration: underline; }
+
+  ul a { display: flex; gap: 0.5rem; align-items: center; padding: 0.25rem 0; line-height: 1.2; }
+  img { flex: none; width: 2.75rem; height: 2.75rem; }
+  small { display: block; color: $text-muted; font-weight: bold; }
+}
+
+.year-strip-year {
+  display: inline-block;
+  font-family: $headings-font-family;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+// One entry on the timeline: drawing on the left, details on the right,
+// with a line joining each drawing to the next.
+.meeting {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 0 1rem;
+  padding-bottom: 1.75rem;
+
+  @include media-breakpoint-up(sm) { grid-template-columns: 5rem 1fr; gap: 0 1.25rem; }
+
+  &:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 1.75rem;
+    bottom: -1.75rem;
+    left: 1.75rem;
+    border-left: 3px solid $act-medium-blue;
+    transform: translateX(-50%);
+
+    @include media-breakpoint-up(sm) { top: 2.5rem; bottom: -2.5rem; left: 2.5rem; }
+  }
+
+  p { margin-bottom: 0.5rem; }
+  summary { color: $link-color; cursor: pointer; }
+}
+
+.meeting-art { position: relative; width: 100%; height: auto; }
+.meeting-body { min-width: 0; }
+.meeting-date { font-weight: bold; }
+.meeting-meta { color: $text-muted; font-size: 0.9em; }
+
+.meeting-minutes {
+  margin: 0.5rem 0 1rem;
+  padding: 1rem 1.25rem;
+  background: $act-light-blue;
+  border-radius: 0.5rem;
+
+  > :last-child { margin-bottom: 0; }
+}
+
+.meeting-links {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}

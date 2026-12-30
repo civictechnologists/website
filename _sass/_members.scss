@@ -1,4 +1,7 @@
-// Member organizations on the homepage and /about: white cards over a network pattern.
+// Link to /members from /about. Looks like one of the action tiles.
+.member-tile { margin: 1rem 0 2rem; }
+
+// Member organizations on the homepage and /members: white cards over a network pattern.
 .member-panel {
   margin: 1rem 0;
   padding: 1rem;
@@ -53,7 +56,15 @@
   }
 
   // Used only when JavaScript is off. Otherwise members-list.html sets the colors.
-  li:nth-child(even) a:not(.member-join) { border-left-color: var(--member-color, #{$act-old-glory-red}); }
+  // Two columns on phones and three above that, so the pattern differs.
+  @include media-breakpoint-down(md) {
+    li:nth-child(4n + 2) a:not(.member-join),
+    li:nth-child(4n + 3) a:not(.member-join) { border-left-color: var(--member-color, #{$act-old-glory-red}); }
+  }
+
+  @include media-breakpoint-up(md) {
+    li:nth-child(even) a:not(.member-join) { border-left-color: var(--member-color, #{$act-old-glory-red}); }
+  }
 
   .member-name {
     font-family: $headings-font-family;

@@ -1,0 +1,32 @@
+{%- assign m = include.meeting -%}
+{%- case m.record -%}
+  {%- when "approved" -%}{%- assign record = "Approved minutes" -%}
+  {%- when "unapproved" -%}{%- assign record = "Minutes, no approval on record" -%}
+  {%- when "summary" -%}{%- assign record = "Summary, no formal minutes" -%}
+  {%- when "agenda" -%}{%- assign record = "Agenda only" -%}
+  {%- when "held" -%}{%- assign record = "No minutes found" -%}
+  {%- when "scheduled" -%}{%- assign record = "Scheduled, no minutes found" -%}
+  {%- when "closed" -%}{%- assign record = "Closed session" -%}
+{%- endcase -%}
+{%- assign type = site.data.meeting_types | where: "name", m.type | first -%}
+<article class="meeting" id="{{ m.date | date: "%Y-%m-%d" }}">
+  <img class="meeting-art" src="{{ "/assets/images/art/events/" | append: type.art | append: ".svg" | relative_url }}" alt="" width="120" height="120" loading="lazy">
+  <div class="meeting-body">
+    <div class="meeting-date">{% if m.date_text %}{{ m.date_text }}{% else %}{{ m.date | date: "%b %-d, %Y" }}{% endif %}</div>
+    <h3 class="h5 mb-0">{{ m.title }}</h3>
+    <p class="meeting-meta">{{ m.type }}{% if m.record %} · {{ record }}{% endif %}</p>
+    {% if m.summary %}<p>{{ m.summary }}</p>{% endif %}
+    {% if m.minutes %}
+    <details>
+      <summary>{% if m.record == "approved" or m.record == "unapproved" %}Read the minutes{% else %}Read the notes{% endif %}<span class="visually-hidden">: {{ m.title }}, {{ m.date | date: "%b %-d, %Y" }}</span></summary>
+      <div class="meeting-minutes">{{ m.minutes | markdownify }}</div>
+    </details>
+    {% endif %}
+    {% if m.links %}
+    <ul class="meeting-links">
+      {% for link in m.links %}<li><a href="{{ link.url | relative_url }}">{{ link.text }}{% if link.url contains ".pdf" %} (PDF){% elsif link.url contains ".docx" %} (Word){% endif %}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</article>

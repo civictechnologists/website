@@ -5,8 +5,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="stylesheet" href="{{ "/assets/stylesheets/main.css" | relative_url }}">
-    <script src="{{ "/assets/javascripts/main.js" | relative_url }}"></script>
+    {% comment %} Cloudflare and browsers keep these files for hours. The build time in the URL makes them fetch the new version after each deploy. {% endcomment %}
+    <link rel="stylesheet" href="{{ "/assets/stylesheets/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script src="{{ "/assets/javascripts/main.js" | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 
     <link rel="icon" href="{{ "/assets/images/icon.png" | relative_url }}">
     <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="{{ "/feed.xml" | relative_url }}">

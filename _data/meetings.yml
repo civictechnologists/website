@@ -1,0 +1,547 @@
+# Powers /meetings. Newest first.
+#   date:      first day of the meeting. Also the entry's link, as in /meetings#2024-01-22
+#   date_text: use when the date is a range or only the month is known
+#   type:      Board, Delegates, Town hall, Congress, Community or Social, or
+#              Milestone for a key date that was not a meeting (leave out record).
+#              Drawings are set in meeting_types.yml
+#   highlight: short label. Puts the entry on the strip of years at the top of the page.
+#              Use it for two or three key events a year
+#   record:    what we have to go on. One of
+#                approved    minutes the board approved
+#                unapproved  minutes, but no approval on record
+#                summary     a summary written from notes or published reports, not minutes
+#                agenda      an agenda, but no notes
+#                held        it took place, but no minutes or notes were found
+#                scheduled   it was announced or on the calendar, and nothing more was found
+#                closed      closed session, so only the date is listed
+#   summary:   one or two sentences
+#   minutes:   full minutes or longer notes (Markdown), shown when a reader opens them
+#   links:     text and url of related resolutions or news posts
+# This page and this repository are public. Leave out email addresses, meeting links,
+# guests' names, legal advice, negotiations and anything discussed in closed session.
+# Where something is left out of minutes, say so in the minutes.
+
+- date: 2026-12-09
+  date_text: Dec 9–15, 2026
+  type: Congress
+  title: Board election
+  record: summary
+  summary: Delegates voted online, following the October Congress. They elected Francis Li, Nick Floersch and Harlan Weber to the board.
+  links:
+    - text: Current board
+      url: /about
+
+- date: 2026-10-20
+  type: Milestone
+  title: ACT leaves Hack Club's fiscal sponsorship
+  highlight: ACT leaves Hack Club
+  summary: With its own 501(c)(3) status in place, ACT signed the agreement to end Hack Club's sponsorship and move its funds to its own bank account.
+  links:
+    - text: IRS determination letter
+      url: /assets/documents/governance/2026-04-02-irs-determination-letter.pdf
+
+- date: 2026-10-17
+  date_text: Oct 17–18, 2026
+  type: Congress
+  title: ACT Congress 2026
+  highlight: ACT Congress 2026
+  record: summary
+  summary: ACT's first in-person Congress, hosted by Florida Community Innovation in Orlando, with an online option. Motions were made to approve an interim budget and to create a Rules Committee to review the bylaws. Voting on them was set to take place online afterward, and the results are not posted here yet.
+  links:
+    - text: Announcement
+      url: /2026/09/join-act-congress-orlando-2026
+    - text: Florida Community Innovation's report
+      url: https://floridainnovation.org/2026/12/02/fci-hosts-first-in-person-act-congress-in-orlando-florida/
+
+- date: 2026-05-21
+  type: Board
+  title: Board meeting
+  record: held
+
+- date: 2026-04-02
+  type: Milestone
+  title: IRS recognizes ACT as a 501(c)(3) public charity
+  highlight: 501(c)(3) status
+  summary: The IRS confirmed that ACT is tax exempt and that donations to it are tax deductible.
+  links:
+    - text: IRS determination letter
+      url: /assets/documents/governance/2026-04-02-irs-determination-letter.pdf
+
+- date: 2026-03-30
+  type: Board
+  title: Board meeting
+  record: summary
+  summary: The board planned the 2026 Congress and CityCamp and reviewed ACT's 501(c)(3) application. The notes record no formal votes.
+  minutes: |
+    - **501(c)(3) status:** reviewed the amended filing.
+    - **Congress:** Florida Community Innovation to host. The date moved to about mid-October.
+    - **CityCamp:** ACT to host CityCamp.
+    - **Budget:** an annual budget to be prepared.
+    - **Membership:** member organizations to sign new memorandums of understanding.
+    - **Code of Conduct:** to be reviewed.
+    - **Operations:** name backups for the newsletter, Zoom, Discord and shared files, and reorganize the shared drive.
+
+    *Written from working notes, which the board has not approved as minutes. Funding discussions and personal matters are left out.*
+  links:
+    - text: "Resolution signed April 1: amendment of articles"
+      url: /assets/documents/governance/2026-04-01-resolution-amendment-of-articles.pdf
+
+- date: 2026-02-19
+  type: Town hall
+  title: February town hall
+  record: agenda
+  summary: The agenda covered applications to host the 2026 Congress and updates from around the network.
+
+- date: 2026-01-22
+  type: Town hall
+  title: Winter town hall
+  record: scheduled
+  links:
+    - text: Announcement
+      url: /2026/01/january-2026-newsletter
+
+- date: 2025-12-18
+  type: Social
+  title: Virtual holiday party
+  record: scheduled
+  links:
+    - text: Announcement
+      url: /2025/11/november-2025-newsletter
+
+- date: 2025-12-04
+  type: Board
+  title: Board meeting
+  record: scheduled
+
+- date: 2025-10-23
+  type: Social
+  title: Fall virtual social
+  record: scheduled
+
+- date: 2025-08-21
+  type: Delegates
+  title: Summer delegates meeting
+  record: summary
+  summary: The executive director and member organizations gave updates.
+  minutes: |
+    - **Director's update:** a how-to guide on consulting, a possible in-person Congress in 2026, Code for All, and CityCamp.
+    - **Member updates:** Code for Philly, OpenOakland and SF Civic Tech.
+
+    *Written from working notes, not approved minutes.*
+  links:
+    - text: Announcement
+      url: /2025/08/august-2025-newsletter
+
+- date: 2025-07-17
+  type: Town hall
+  title: Summer town hall
+  record: scheduled
+  links:
+    - text: Announcement
+      url: /2025/07/july-2025-newsletter
+
+- date: 2025-06-28
+  type: Congress
+  title: ACT Congress 2025
+  highlight: ACT Congress 2025
+  record: summary
+  summary: A half-day online event with a delegates' session followed by an open unconference. Delegates elected Brianda Hernandez, Aslan French, Noel Hidalgo and Nicole Dan to the board. A vote on the 2025–2026 budget was also planned, but no record of the result has been found.
+  links:
+    - text: Announcement
+      url: /2025/06/june-2025-newsletter
+    - text: Director's report
+      url: /2025/07/july-2025-newsletter
+
+# Happened at the June 28 election. Dates must be unique, so this one sits a day earlier.
+- date: 2025-06-27
+  date_text: June 2025
+  type: Milestone
+  title: Jill Bjers leaves the board
+  summary: Jill Bjers, one of ACT's three original directors, left the board at the June election.
+  links:
+    - text: Announcement of the election
+      url: /2025/06/june-2025-newsletter
+
+- date: 2025-06-19
+  type: Social
+  title: Spring social
+  record: scheduled
+  links:
+    - text: Announcement
+      url: /2025/06/june-2025-newsletter
+
+- date: 2025-05-15
+  type: Delegates
+  title: Spring delegates meeting
+  record: summary
+  summary: Delegates prepared for the June Congress and heard plans for CityCamp.
+  minutes: |
+    **Organizations present:** Code for Boston, Code for BTV, Charlottesville, Code for Dayton, Code for Philly, Code with the Carolinas, Florida Community Innovation, Open Austin, Open Cleveland, Open Eugene and SF Civic Tech.
+
+    - **Congress, June 28:** the plan was to approve a budget, elect board members and discuss the values document.
+    - **CityCamp:** registration and a map of events.
+
+    *Written from working notes, not approved minutes.*
+  links:
+    - text: Announcement
+      url: /2025/05/may-2025-newsletter
+
+- date: 2025-04-17
+  type: Town hall
+  title: Spring town hall
+  record: summary
+  summary: The meeting covered the return of CityCamp, ACT's vision, mission and values, a sticker order for member organizations, member updates, and the date of the first Congress. Code with the Carolinas was introduced.
+  links:
+    - text: Announcement
+      url: /2025/04/april-2025-newsletter
+
+- date: 2025-03-20
+  type: Social
+  title: Spring virtual happy hour
+  record: summary
+  summary: An open social with early CityCamp plans, news of a sticker order, and projects and resources shared by member organizations and guests.
+  links:
+    - text: Announcement
+      url: /2025/03/march-2025-newsletter
+
+- date: 2025-02-27
+  type: Delegates
+  title: Delegates meeting
+  record: summary
+  summary: Delegates adopted their first resolution, a commitment to supporting diverse communities, and voted to expand the Membership Committee's duties.
+  minutes: |
+    **Roll call:** Atlanta, Austin, Boston, Burlington, Dayton, Florida Community Innovation, Oakland, Sacramento/Fresno and San Francisco.
+
+    **Votes**
+
+    - **Resolution One – Twenty-Twenty-Five.** Adopted unanimously. It reaffirms ACT's support for everyone working to improve civic society, public government and their communities, and its opposition to discrimination.
+    - **Membership Committee duties.** Voted in favor of adding this to the bylaws as section 6.12.8, with none opposed: "Promote practices that ensure our events and spaces are welcoming, safe, and inclusive to all individuals," without regard to a list of personal characteristics. Moved by Christopher Whitaker and seconded by a delegate.
+
+    **Discussion**
+
+    - **Ombudsperson:** the executive director was asked to research how an independent ombudsperson could help resolve conflicts within ACT, and who might serve.
+    - **CityCamp:** general interest in bringing it back, with September proposed.
+
+    *Written from working notes, not approved minutes. The quoted amendment is shortened.*
+  links:
+    - text: Report on the resolution
+      url: /2025/03/march-2025-newsletter
+    - text: Earlier joint statement
+      url: /2025/01/committment-to-supporting-our-communities
+
+- date: 2025-01-16
+  type: Town hall
+  title: First town hall
+  highlight: First town hall
+  record: summary
+  summary: An introduction to the new network, which then had 13 members.
+  minutes: |
+    - **Meetings:** a repeating quarterly cycle of town halls, delegates meetings and socials.
+    - **Committees:** volunteers needed.
+    - **Finances:** $6,000 raised so far, and work on 501(c)(3) status under way.
+    - **Open discussion:** starting groups in new cities, and people's hopes for the network and for a Congress.
+
+    *Written from working notes, not approved minutes. Attendees' names are left out.*
+  links:
+    - text: Announcement
+      url: /2025/01/january-2025-newsletter
+
+- date: 2024-12-19
+  type: Social
+  title: Virtual holiday mixer
+  record: scheduled
+  links:
+    - text: Announcement
+      url: /2024/12/december-2024-newsletter
+
+- date: 2024-11-20
+  type: Board
+  title: Special board meeting
+  record: unapproved
+  summary: The board took up the bylaws, amended articles, Code of Conduct and membership agreement. The signed resolutions are linked below.
+  minutes: |
+    Held online in closed session.
+
+    **Called to order:** 9:39 pm ET
+
+    **Roll call:** Harlan Weber, Jake Durell, Noel Hidalgo, Matt Zagaja, Jill Bjers, Brianda Hernandez and Christopher Whitaker.
+
+    **Unfinished business**
+
+    1. Resolution amending the articles.
+    2. Discussion of posting the bylaws publicly.
+    3. Resolution adopting the bylaws, appointing the Membership Committee, and adopting the Mission and Values Statement and Conflict of Interest Policy.
+
+    **New business**
+
+    1. Resolution adopting the Code of Conduct.
+    2. Resolution of the Membership Committee approving the template memorandum of understanding for members.
+    3. Insurance.
+
+    **Approval of prior minutes:** not applicable.
+
+    **Adjournment:** moved by Noel Hidalgo at 10:56 pm and seconded by Jill Bjers.
+
+    *Edited for the web. Details of the insurance discussion are left out. The approval section of these minutes is blank.*
+  links:
+    - text: "Resolution: articles"
+      url: /assets/documents/governance/2024-11-20-resolution-amendment-of-articles.pdf
+    - text: "Resolution: bylaws and related documents"
+      url: /assets/documents/governance/2024-11-20-resolution-bylaws-and-related-documents.pdf
+    - text: "Resolution: Code of Conduct"
+      url: /assets/documents/governance/2024-11-20-resolution-code-of-conduct.pdf
+    - text: "Resolution: membership agreement"
+      url: /assets/documents/governance/2024-11-20-resolution-membership-mou.pdf
+
+- date: 2024-11-13
+  type: Board
+  title: Board meeting
+  record: unapproved
+  summary: The board voted on Noel Hidalgo's seat, the bylaws, the membership agreement, the Membership Committee and the first seven members.
+  minutes: |
+    **Present:** Christopher Whitaker, Noel Hidalgo, Jill Bjers and Matt Zagaja.
+
+    **Votes**
+
+    - **Noel Hidalgo to the board.** Moved by Christopher, seconded by Jill. Approved unanimously.
+    - **Bylaws.** Moved by Christopher, seconded by Noel. All in favor. At Matt's suggestion, a clause was added allowing technical changes within 60 days.
+    - **Memorandum of understanding for members.** The board discussed minor additions, including on dispute resolution. Moved by Christopher, seconded by Jill. Approved unanimously.
+    - **Membership Committee: Christopher Whitaker and Harlan Weber.** Moved by Christopher, seconded by Noel. All in favor.
+    - **First members.** Moved by Christopher. All in favor, on condition that each signs the memorandum of understanding:
+        - Civic Tech Atlanta
+        - Code for Dayton
+        - SF Civic Tech
+        - Code for Philly
+        - BetaNYC
+        - Chi Hack Night
+        - Civic Tech New England (Code for Boston)
+
+    **Adjournment:** moved by Christopher, seconded by Matt. All in favor. Adjourned at 9:31 pm CT.
+
+    *Edited for the web. Part of the discussion before the bylaws vote, which concerned legal advice, is left out. The board signed resolutions on Noel's term on November 18 and on the bylaws on November 20.*
+  links:
+    - text: "Resolution: renewal of director term"
+      url: /assets/documents/governance/2024-11-18-resolution-renewal-of-director-term.pdf
+
+- date: 2024-07-29
+  type: Board
+  title: Board and staff meeting
+  record: scheduled
+  links:
+    - text: "Resolution signed July 31: executive director"
+      url: /assets/documents/governance/2024-07-31-resolution-executive-director.pdf
+
+- date: 2024-03-25
+  type: Milestone
+  title: Hack Club becomes ACT's fiscal sponsor
+  highlight: Hack Club sponsorship begins
+  summary: The agreement with The Hack Foundation, known as Hack Club, took effect, replacing the Open Collective Foundation. ACT's funds moved over by April 2.
+  links:
+    - text: Resolution authorizing the move
+      url: /assets/documents/governance/2024-03-22-resolution-fiscal-sponsorship.pdf
+
+- date: 2024-03-21
+  type: Board
+  title: Board and staff meeting
+  record: scheduled
+  links:
+    - text: "Resolution signed March 22: fiscal sponsorship"
+      url: /assets/documents/governance/2024-03-22-resolution-fiscal-sponsorship.pdf
+
+- date: 2024-03-19
+  type: Milestone
+  title: Terms settled for keeping "Code for" names
+  highlight: '"Code for" name terms settled'
+  summary: Code for America confirmed final terms of a template agreement, negotiated with ACT and former Brigades. It lets local groups keep a "Code for" name they were using on June 30, 2023, whether or not they have a fiscal sponsor. Each group signs its own agreement with Code for America. ACT supported the terms but is not a party.
+  links:
+    - text: Blank template agreement, May 2024 version
+      url: /assets/documents/history/2024-05-24-code-for-name-coexistence-agreement-template.docx
+
+- date: 2024-03-07
+  type: Community
+  title: Community call on fiscal sponsorship
+  record: held
+  summary: Hack Club presented its fiscal sponsorship program.
+
+- date: 2024-02-28
+  type: Milestone
+  title: Open Collective Foundation announces it will close
+  summary: ACT's fiscal sponsor said it would dissolve at the end of 2024. ACT could no longer accept donations through it as of March 15 and began looking for a new sponsor.
+  links:
+    - text: Open Collective Foundation's announcement
+      url: https://opencollective.com/foundation/updates/announcement-we-are-dissolving-open-collective-foundation-at-the-end-of-this-year
+    - text: ACT's update to supporters
+      url: https://opencollective.com/act-fund/updates/act-ocf-update
+
+- date: 2024-01-22
+  type: Board
+  title: Board and staff meeting
+  record: unapproved
+  summary: The board approved the December minutes and discussed how to share news from around the network.
+  minutes: |
+    **Present:** Noel Hidalgo, Jill Bjers and Brianda Hernandez.
+
+    **Opened:** 8:35 pm
+
+    **Previous minutes:** ratified by all present.
+
+    **Follow-up from the last meeting**
+
+    - Jill to post about delegates' interest in helping this week.
+    - Noel to contact Harlan about venues for a summit or congress.
+    - Brianda has created the #group-wins channel in Discord.
+
+    **501(c)(3) status:** Jake to send an update separately.
+
+    **Communications**
+
+    - Discussed whether ACT is ready to gather and share stories from the network.
+    - No national civic tech newsletter was known. Volunteers could help with one, so delegates will be asked.
+    - LinkedIn is providing the most value and should be promoted to the community.
+    - Possible content includes the #group-wins channel. A social media work session was suggested.
+    - Help is needed, which is a good way to get the community involved.
+
+    **Adjourned:** 9:09 pm
+
+    *Edited for the web. Follow-up items on individual correspondence and a possible fiscal sponsor are left out.*
+
+- date: 2024-01-17
+  type: Community
+  title: Meeting of member groups with "Code for" names
+  record: scheduled
+
+- date: 2023-12-18
+  type: Board
+  title: Board and staff meeting
+  record: approved
+  summary: The board set its meeting schedule and decided that its minutes would be open by default. Approved January 22, 2024.
+  minutes: |
+    **Present:** Harlan Weber, Noel Hidalgo, Jill Bjers, Matt Zagaja, Brianda Hernandez and Jake Durell.
+
+    **Opened:** 8:41 pm
+
+    **Shared accounts**
+
+    - ACT will keep one shared email account and revisit this if more are needed.
+    - ACT will keep one shared drive, open to the board and staff.
+
+    **Board meetings**
+
+    - Monthly board and staff meetings on the fourth Monday, 30 minutes each, starting at 8:30 pm.
+    - A board member facilitates each meeting, prepares the agenda and makes sure the previous notes are approved. January: Jill. February: Harlan. March: Noel. April: Jill.
+    - One running document for all meetings, with a PDF of each approved set of notes shared with the community.
+    - Notes are open by default. The board may use executive sessions for sensitive topics that shouldn't be shared publicly.
+
+    **Next steps**
+
+    - Jake and Matt to continue the 501(c)(3) application (Form 1023). Jake to share the documents with the board again.
+    - Jake to continue work on the bylaws, with a status update by the end of 2023.
+    - Jill to create an interest form for people who want to help with the vision and purpose statement and core activities, and post it for delegates.
+    - Harlan to estimate the cost of hosting a summit or congress. Jill to share information from past congresses.
+    - Brianda to create a Discord channel for sharing wins.
+
+    **Closed:** 10:02 pm
+
+    *Edited for the web. Account details, individual correspondence, and discussion of naming rights and a fiscal sponsor are left out.*
+
+- date: 2023-12-07
+  type: Delegates
+  title: Delegates meeting
+  record: summary
+  summary: Delegates heard updates on ACT's nonprofit status and governance, a call for volunteers, and news from member groups, and discussed what ACT should do next.
+
+- date: 2023-10-18
+  type: Board
+  title: Board meeting
+  record: closed
+
+- date: 2023-09-20
+  type: Milestone
+  title: ACT is incorporated in Vermont
+  highlight: ACT incorporates
+  summary: ACT became a Vermont nonprofit corporation.
+  links:
+    - text: Original Articles of Incorporation
+      url: /assets/documents/governance/2023-09-20-articles-of-incorporation.pdf
+
+- date: 2023-08-18
+  type: Board
+  title: Board meeting
+  record: closed
+  links:
+    - text: "Resolution signed August 31: interim officers"
+      url: /assets/documents/governance/2023-08-31-resolution-interim-officers.pdf
+
+- date: 2023-08-15
+  type: Milestone
+  title: Christopher Whitaker leaves the board, and Noel Hidalgo joins
+  summary: The board accepted the resignation of Christopher Whitaker, one of ACT's three original directors, and appointed Noel Hidalgo to the open seat. Christopher returned as executive director in July 2024.
+  links:
+    - text: "Resolution: director resignation and appointment"
+      url: /assets/documents/governance/2023-08-15-resolution-director-resignation-and-appointment.pdf
+
+- date: 2023-07-27
+  type: Delegates
+  title: Delegates meeting
+  record: scheduled
+  summary: Called to review a draft mission and values document and possibly vote on it.
+  links:
+    - text: Announcement
+      url: /2023/07/july-act-newsletter
+
+- date: 2023-06-29
+  type: Social
+  title: June social hour
+  record: scheduled
+  links:
+    - text: Announcement
+      url: /2023/06/act-june-social-hour
+
+- date: 2023-06-02
+  date_text: June 2023
+  type: Community
+  title: Inception meeting
+  record: agenda
+  summary: The agenda covered thanks to volunteers, volunteer agreements, and ACT's first organizational plan, articles and bylaws. The exact date is not known, and nothing found confirms that the meeting took place.
+
+- date: 2023-03-16
+  type: Community
+  title: "First community meeting: Getting Our ACT Together"
+  highlight: First community meeting
+  record: summary
+  summary: Organizers from civic tech groups across the country met online to talk about forming a new network.
+  minutes: |
+    **Places represented:** Anchorage, Asheville, Austin, Boston, Burlington, Charlotte, Chicago, Dayton, Fresno, Honolulu, Missoula, Nashville, Oakland, Philadelphia, San Francisco and Seattle.
+
+    - **Code of Conduct:** a draft was introduced, with interim moderators.
+    - **About ACT:** an introduction to the new alliance, with Discord as its gathering place.
+    - **Finances:** keeping local groups' funds and technology running after June 30, when their existing sponsorship ended.
+    - **What people wanted:** shared communication, storytelling, and mutual support rather than top-down direction.
+    - **Governance:** ways to handle membership and voting, and how to form a representative body.
+
+    The notes record no decisions.
+
+    *Written from working notes, not approved minutes. Attendees' names and discussion of negotiations are left out.*
+
+- date: 2023-02-08
+  date_text: "2023, date uncertain"
+  type: Milestone
+  title: Open Collective Foundation becomes ACT's first fiscal sponsor
+  summary: The exact start date is not known. ACT's Open Collective page was created on February 8, 2023, and its first donation through the foundation came in on May 15, 2023.
+  links:
+    - text: ACT's Open Collective page
+      url: https://opencollective.com/act-fund
+
+# A copy of this memo is in DOCS/history/, in case the original is taken down.
+- date: 2023-02-01
+  type: Milestone
+  title: Code for America announces changes to its Brigade program
+  highlight: Brigade program changes
+  summary: In a memo to its local volunteer groups, known as Brigades, Code for America said it would stop handling their finances and that they would become independent over the next six months. It later described this as ending the program. Organizers from those groups went on to form ACT.
+  links:
+    - text: Code for America's memo
+      url: https://discourse.codeforamerica.org/t/2023-network-announcements-and-reflections/1640
+    - text: Code for America's March 2023 follow-up
+      url: https://codeforamerica.org/news/reflections-on-the-brigade-networks-next-chapter/
+    - text: StateScoop's report
+      url: https://statescoop.com/code-for-america-local-brigades-ending/

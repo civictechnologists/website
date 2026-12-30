@@ -1,0 +1,16 @@
+<div class="table-responsive">
+  <table class="table board-table officers-table">
+    <thead>
+      <tr><th scope="col">Role</th><th scope="col">Name</th><th scope="col">Since</th></tr>
+    </thead>
+    <tbody>
+      {%- for person in include.officers %}
+      <tr>
+        <td>{{ person.role }}</td>
+        <td><strong>{{ person.name }}</strong></td>
+        <td>{{ person.since | date: "%b %-d, %Y" }}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</div>
